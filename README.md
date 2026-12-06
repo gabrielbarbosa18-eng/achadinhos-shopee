@@ -8,7 +8,7 @@ Ofertas e cupons todos os dias, com preço baixo de verdade, sem enrolação.
 ## 🛍️ Site de ofertas
 👉 https://achados.me/lojashopee
 
-## 🛒 Catálogo — 130 ofertas
+## 🛒 Catálogo — 230 ofertas
 
 | Foto | Produto | Preço | Comprar |
 |---|---|---|---|
@@ -142,6 +142,106 @@ Ofertas e cupons todos os dias, com preço baixo de verdade, sem enrolação.
 | ![Mangueira Mágica Expansível Elástica Flexível Tamanhos](128.jpg) | Mangueira Mágica Expansível Elástica Flexível Tamanhos | Antes R$41,08 → Agora R$29,99 | [Comprar na Shopee](https://s.shopee.com.br/4LLVoraSgY) |
 | ![Carregador rápido de 120W 67W com 6A USB C cabo 1M](129.jpg) | Carregador rápido de 120W 67W com 6A USB C cabo 1M | Antes R$49,75 → Agora R$19,90 | [Comprar na Shopee](https://s.shopee.com.br/4Vew1AZpLb) |
 | ![Chinelo Sandália Ortopédica Feminino Antiaderente](130.jpg) | Chinelo Sandália Ortopédica Feminino Antiaderente | Agora R$18,36 | [Comprar na Shopee](https://s.shopee.com.br/gSDS7oQ7s) |
+| ![Papete feminina Pérolas de strass de luxo sandália](131.jpg) | Papete feminina Pérolas de strass de luxo sandália | Agora R$79,59 | [Comprar na Shopee](https://s.shopee.com.br/5AucpIfOgB) |
+| ![Sacos Lavar Sapato Saco De Viagem Armazenamento Malha](132.jpg) | Sacos Lavar Sapato Saco De Viagem Armazenamento Malha | Antes R$49,83 → Agora R$17,44 | [Comprar na Shopee](https://s.shopee.com.br/1CWfnz4AC) |
+| ![Organizador Multiuso Suporte de Bolsas Cosméticos](133.jpg) | Organizador Multiuso Suporte de Bolsas Cosméticos | Antes R$99,97 → Agora R$29,99 | [Comprar na Shopee](https://s.shopee.com.br/BVws6yQpF) |
+| ![Sapateira Organizadora com 9 Prateleiras para](134.jpg) | Sapateira Organizadora com 9 Prateleiras para | Antes R$199,97 → Agora R$57,99 | [Comprar na Shopee](https://s.shopee.com.br/LpN4PxnUI) |
+| ![NIVEA Hidratante Labial Amora Shine 4,8g](135.jpg) | NIVEA Hidratante Labial Amora Shine 4,8g | Antes R$28,05 → Agora R$15,99 | [Comprar na Shopee](https://s.shopee.com.br/W8nGixA9L) |
+| ![beauty of joseon revive eye serum ginseng + retinal](136.jpg) | beauty of joseon revive eye serum ginseng + retinal | Antes R$195,00 → Agora R$39,00 | [Comprar na Shopee](https://s.shopee.com.br/2qWi31J4th) |
+| ![Hidratante Creme Facial Pele De Porcelana Kokeshi 30g](137.jpg) | Hidratante Creme Facial Pele De Porcelana Kokeshi 30g | Antes R$43,26 → Agora R$25,09 | [Comprar na Shopee](https://s.shopee.com.br/30q8FKIRYk) |
+| ![1/2 Ralo Inteligente 10x10/15x15Cm Click Inox Banheiro](138.jpg) | 1/2 Ralo Inteligente 10x10/15x15Cm Click Inox Banheiro | Antes R$33,71 → Agora R$20,90 | [Comprar na Shopee](https://s.shopee.com.br/3B9YRdHoDn) |
+| ![Chinelo Feminino Estampado Confortável Casual Dia a](139.jpg) | Chinelo Feminino Estampado Confortável Casual Dia a | Agora R$26,99 | [Comprar na Shopee](https://s.shopee.com.br/4fyMEOC6B6) |
+| ![Babuche Feminina Leve Confortável Sola Antiderrapante](140.jpg) | Babuche Feminina Leve Confortável Sola Antiderrapante | Agora R$29,90 | [Comprar na Shopee](https://s.shopee.com.br/4qHmQhBSq9) |
+| ![Cascata Led Pisca Pisca Cortina Luz RGB Amarela](141.jpg) | Cascata Led Pisca Pisca Cortina Luz RGB Amarela | Antes R$54,22 → Agora R$31,99 | [Comprar na Shopee](https://s.shopee.com.br/5AucpJf3sP) |
+| ![BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL](142.jpg) | BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL | Antes R$40,16 → Agora R$24,90 | [Comprar na Shopee](https://s.shopee.com.br/4fyMEOgxtK) |
+| ![Kit Lavabo Pet Ambar Difusor de Varetas e Saboneteira](143.jpg) | Kit Lavabo Pet Ambar Difusor de Varetas e Saboneteira | Antes R$46,03 → Agora R$29,00 | [Comprar na Shopee](https://s.shopee.com.br/4qHmQhgKYN) |
+| ![1/2/3 Unidades Luminárias Solares Impermeáveis Prova](144.jpg) | 1/2/3 Unidades Luminárias Solares Impermeáveis Prova | Antes R$45,08 → Agora R$22,99 | [Comprar na Shopee](https://s.shopee.com.br/4LLVpmiEZI) |
+| ![EZ Silver Essence - Eau de Parfum 100ml](145.jpg) | EZ Silver Essence - Eau de Parfum 100ml | Antes R$69,08 → Agora R$44,90 | [Comprar na Shopee](https://s.shopee.com.br/4Vew25hbEL) |
+| ![Panos de Chão Gigante Microfibra Multiuso 60x80 Alta](146.jpg) | Panos de Chão Gigante Microfibra Multiuso 60x80 Alta | Antes R$48,32 → Agora R$28,99 | [Comprar na Shopee](https://s.shopee.com.br/5fqtQF3Q2m) |
+| ![Sandália Rasteira Feminina Adulto e Infantil com Nó](147.jpg) | Sandália Rasteira Feminina Adulto e Infantil com Nó | Agora R$39,90 | [Comprar na Shopee](https://s.shopee.com.br/5qAJcY2mhp) |
+| ![1/2/3 Suporte De Shampoo Preto Organizador Alta](148.jpg) | 1/2/3 Suporte De Shampoo Preto Organizador Alta | Antes R$35,11 → Agora R$15,80 | [Comprar na Shopee](https://s.shopee.com.br/5LE31d4gik) |
+| ![ROMANTIC CROWN Garrafa Térmica 800ml Aço Inox 304](149.jpg) | ROMANTIC CROWN Garrafa Térmica 800ml Aço Inox 304 | Antes R$99,96 → Agora R$44,98 | [Comprar na Shopee](https://s.shopee.com.br/5VXTDw43Nn) |
+| ![Sache Friskies Gatos caixa com 15 unidades de 85g cada](150.jpg) | Sache Friskies Gatos caixa com 15 unidades de 85g cada | Antes R$51,52 → Agora R$32,46 | [Comprar na Shopee](https://s.shopee.com.br/AKciyoleZk) |
+| ![Escova Secadora Britânia 4 em 1 Nanocerâmica 1300W](151.jpg) | Escova Secadora Britânia 4 em 1 Nanocerâmica 1300W | Antes R$139,56 → Agora R$94,90 | [Comprar na Shopee](https://s.shopee.com.br/50bCd1aPdX) |
+| ![Lancheira Portátil Térmico Resfriador De Almoço Lanche](152.jpg) | Lancheira Portátil Térmico Resfriador De Almoço Lanche | Antes R$56,20 → Agora R$22,48 | [Comprar na Shopee](https://s.shopee.com.br/2qWi32if28) |
+| ![Livro Infantil Falante Bilíngue Português/Inglês](153.jpg) | Livro Infantil Falante Bilíngue Português/Inglês | Antes R$121,56 → Agora R$38,90 | [Comprar na Shopee](https://s.shopee.com.br/2gDHqjjIN7) |
+| ![Mini Máquina de Waffles Elétrica Portátil Casa Cozinha](154.jpg) | Mini Máquina de Waffles Elétrica Portátil Casa Cozinha | Antes R$57,81 → Agora R$39,89 | [Comprar na Shopee](https://s.shopee.com.br/3B9YRehOME) |
+| ![Principia Kit Duo c/ 2 Protetores Solares Faciais -](155.jpg) | Principia Kit Duo c/ 2 Protetores Solares Faciais - | Antes R$107,13 → Agora R$59,99 | [Comprar na Shopee](https://s.shopee.com.br/30q8FLi1hD) |
+| ![QKZ AK6 fone de ouvido com fio e microfone cobre](156.jpg) | QKZ AK6 fone de ouvido com fio e microfone cobre | Antes R$55,51 → Agora R$24,98 | [Comprar na Shopee](https://s.shopee.com.br/9KkBmzp3b5) |
+| ![EXTENSÃO ELETRICA 10A CABO PP 2X1,0 REFORÇADA 127/220V](157.jpg) | EXTENSÃO ELETRICA 10A CABO PP 2X1,0 REFORÇADA 127/220V | Agora R$18,53 | [Comprar na Shopee](https://s.shopee.com.br/1CWfqOaXI) |
+| ![Kit 6 Pontas Phillips PH2 Pontas Impacto Anti](158.jpg) | Kit 6 Pontas Phillips PH2 Pontas Impacto Anti | Antes R$99,44 → Agora R$17,90 | [Comprar na Shopee](https://s.shopee.com.br/BVws9NxCL) |
+| ![Air Pro 4 Tws Fone De Ouvido Sem Fio Bluetooth 5.1Mini](159.jpg) | Air Pro 4 Tws Fone De Ouvido Sem Fio Bluetooth 5.1Mini | Antes R$59,97 → Agora R$20,99 | [Comprar na Shopee](https://s.shopee.com.br/LpN4SNJrO) |
+| ![Pilha Elgin Palito Comum AAA e AA De Zinco](160.jpg) | Pilha Elgin Palito Comum AAA e AA De Zinco | Antes R$25,84 → Agora R$19,90 | [Comprar na Shopee](https://s.shopee.com.br/W8nGlMgWR) |
+| ![Conjunto de joias requintado KIT5, composto por colar,](161.jpg) | Conjunto de joias requintado KIT5, composto por colar, | Agora R$18,91 | [Comprar na Shopee](https://s.shopee.com.br/2BH1Fppftr) |
+| ![Chinelo Feminino Havaianas Macia Slim Square Sandália](162.jpg) | Chinelo Feminino Havaianas Macia Slim Square Sandália | Agora R$21,99 | [Comprar na Shopee](https://s.shopee.com.br/1gKkeurZum) |
+| ![Espelho Flame Com Moldura Em Couro Orgânico Hall Sala](163.jpg) | Espelho Flame Com Moldura Em Couro Orgânico Hall Sala | Antes R$275,00 → Agora R$44,00 | [Comprar na Shopee](https://s.shopee.com.br/1qeArDqwZp) |
+| ![Ventilador de Mesa Prime Air Maxx Force 6 pás 60W](164.jpg) | Ventilador de Mesa Prime Air Maxx Force 6 pás 60W | Antes R$149,25 → Agora R$100,00 | [Comprar na Shopee](https://s.shopee.com.br/1LhuGIsqak) |
+| ![Controle joystick sem fio Playstation Dualshock PS4](165.jpg) | Controle joystick sem fio Playstation Dualshock PS4 | Antes R$115,17 → Agora R$59,89 | [Comprar na Shopee](https://s.shopee.com.br/1W1KSbsDFn) |
+| ![Fone de Ouvido Sem Fio PRO5 airpods Com Cancelamento](166.jpg) | Fone de Ouvido Sem Fio PRO5 airpods Com Cancelamento | Antes R$238,78 → Agora R$42,98 | [Comprar na Shopee](https://s.shopee.com.br/2VtreSNXBG) |
+| ![mini processador de alimentos elétrico picador de alho](167.jpg) | mini processador de alimentos elétrico picador de alho | Agora R$22,99 | [Comprar na Shopee](https://s.shopee.com.br/2LaRS9OAWF) |
+| ![CARREGADOR PORTÁTIL POWER BANK UNIVERSAL 10.000MAH E](168.jpg) | CARREGADOR PORTÁTIL POWER BANK UNIVERSAL 10.000MAH E | Antes R$101,32 → Agora R$37,49 | [Comprar na Shopee](https://s.shopee.com.br/BVwsAWPuq) |
+| ![Bermuda Esportiva Masculina Short Para Corridas e](169.jpg) | Bermuda Esportiva Masculina Short Para Corridas e | Antes R$39,47 → Agora R$16,97 | [Comprar na Shopee](https://s.shopee.com.br/1CWfrX3Fp) |
+| ![Smartwatch D20 - Relógio Inteligente y68 Esportivo](170.jpg) | Smartwatch D20 - Relógio Inteligente y68 Esportivo | Antes R$40,21 → Agora R$19,30 | [Comprar na Shopee](https://s.shopee.com.br/W8nGmV9Ew) |
+| ![Estilo 5D de Pedra Tapetes De Secagem Rápida Em](171.jpg) | Estilo 5D de Pedra Tapetes De Secagem Rápida Em | Antes R$70,79 → Agora R$16,99 | [Comprar na Shopee](https://s.shopee.com.br/7Kz7PLZrbg) |
+| ![Kit 12 Marmitas Potes 800ml com Travas Laterais BPA](172.jpg) | Kit 12 Marmitas Potes 800ml com Travas Laterais BPA | Antes R$100,00 → Agora R$40,00 | [Comprar na Shopee](https://s.shopee.com.br/7VIXbeZEGj) |
+| ![Varal De Chão Com Abas Dobrável Aço Secalux 12kg Varal](173.jpg) | Varal De Chão Com Abas Dobrável Aço Secalux 12kg Varal | Antes R$146,10 → Agora R$59,90 | [Comprar na Shopee](https://s.shopee.com.br/7fbxnxYavm) |
+| ![Kit Evita Mofo Sanol Sec Leve 4 Pague 3 - 4x100g](174.jpg) | Kit Evita Mofo Sanol Sec Leve 4 Pague 3 - 4x100g | Agora R$29,99 | [Comprar na Shopee](https://s.shopee.com.br/7pvO0GXxap) |
+| ![Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem](175.jpg) | Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem | Antes R$299,97 → Agora R$95,99 | [Comprar na Shopee](https://s.shopee.com.br/80EoCZXKFs) |
+| ![Truss Uso Obrigatório Leave-in Reconstrutor 260ml /](176.jpg) | Truss Uso Obrigatório Leave-in Reconstrutor 260ml / | Antes R$119,05 → Agora R$50,00 | [Comprar na Shopee](https://s.shopee.com.br/3qPFEvHzAb) |
+| ![Controle Remoto Portão Universal Alarme Mini Chaveiro](177.jpg) | Controle Remoto Portão Universal Alarme Mini Chaveiro | Antes R$26,62 → Agora R$18,90 | [Comprar na Shopee](https://s.shopee.com.br/3LSye0JtBW) |
+| ![TWS Fones De Ouvido Bluetooth 5.3 Sem Fio Com Controle](178.jpg) | TWS Fones De Ouvido Bluetooth 5.3 Sem Fio Com Controle | Antes R$73,98 → Agora R$36,99 | [Comprar na Shopee](https://s.shopee.com.br/3VmOqJJFqZ) |
+| ![Sandália Infantil Glitter Menina Sola Antiderrapante](179.jpg) | Sandália Infantil Glitter Menina Sola Antiderrapante | Agora R$16,90 | [Comprar na Shopee](https://s.shopee.com.br/1gKkewQEZE) |
+| ![Mini Aspirador de Pó Portátil Automotivo Casa Sem Fio](180.jpg) | Mini Aspirador de Pó Portátil Automotivo Casa Sem Fio | Antes R$37,27 → Agora R$27,58 | [Comprar na Shopee](https://s.shopee.com.br/1qeArFPbEH) |
+| ![Pilha aaa palito & pilha aa comum inova prime (tubinho](181.jpg) | Pilha aaa palito & pilha aa comum inova prime (tubinho | Agora R$34,99 | [Comprar na Shopee](https://s.shopee.com.br/9AQlajSY5N) |
+| ![Escova 3 Em 1 Vassoura Rodo Gap Limpeza Esfregão Mop](182.jpg) | Escova 3 Em 1 Vassoura Rodo Gap Limpeza Esfregão Mop | Antes R$49,63 → Agora R$15,88 | [Comprar na Shopee](https://s.shopee.com.br/8fUUzoUS6I) |
+| ![Kit Cozinha Infantil de Brinquedo Modelo Novo](183.jpg) | Kit Cozinha Infantil de Brinquedo Modelo Novo | Antes R$79,82 → Agora R$49,49 | [Comprar na Shopee](https://s.shopee.com.br/8pnvC7TolL) |
+| ![Mini Lâmpada Led USB De Mesa Com Clipe Flexível UV](184.jpg) | Mini Lâmpada Led USB De Mesa Com Clipe Flexível UV | Antes R$45,41 → Agora R$19,98 | [Comprar na Shopee](https://s.shopee.com.br/9fN2BeQe4W) |
+| ![Perfume Masculino 100ml Fragrância Elegante Longa](185.jpg) | Perfume Masculino 100ml Fragrância Elegante Longa | Antes R$49,98 → Agora R$27,99 | [Comprar na Shopee](https://s.shopee.com.br/9pgSNxQ0jZ) |
+| ![Kit Gota de Colágeno Pele de Porcelana Kokeshi](186.jpg) | Kit Gota de Colágeno Pele de Porcelana Kokeshi | Antes R$78,15 → Agora R$46,11 | [Comprar na Shopee](https://s.shopee.com.br/3B9YRiK7UX) |
+| ![Papel de Parede Madeira 3D 5 METROS X 45CM Auto](187.jpg) | Papel de Parede Madeira 3D 5 METROS X 45CM Auto | Antes R$29,79 → Agora R$16,98 | [Comprar na Shopee](https://s.shopee.com.br/2gDHqnM1VS) |
+| ![Papel de Parede Autocolante Textura Madeira 5m x 45cm,](188.jpg) | Papel de Parede Autocolante Textura Madeira 5m x 45cm, | Antes R$52,75 → Agora R$18,99 | [Comprar na Shopee](https://s.shopee.com.br/2qWi36LOAV) |
+| ![Power Bank Solar 10000mAh Carregador Portátil Bateria](189.jpg) | Power Bank Solar 10000mAh Carregador Portátil Bateria | Antes R$159,80 → Agora R$79,90 | [Comprar na Shopee](https://s.shopee.com.br/3g5p2dIDTg) |
+| ![Mangueira Jardim Reforçada Trançada Completa](190.jpg) | Mangueira Jardim Reforçada Trançada Completa | Antes R$26,83 → Agora R$16,90 | [Comprar na Shopee](https://s.shopee.com.br/3qPFEwHa8j) |
+| ![Chinelo BABUCHE PLATAFORMA ALTA NUVEM MACIA 100 %](191.jpg) | Chinelo BABUCHE PLATAFORMA ALTA NUVEM MACIA 100 % | Agora R$36,99 | [Comprar na Shopee](https://s.shopee.com.br/5AucpOhNAK) |
+| ![Kit 2 Body Splash Ameixa Negra, Maracujá, ou Uva](192.jpg) | Kit 2 Body Splash Ameixa Negra, Maracujá, ou Uva | Antes R$80,22 → Agora R$36,90 | [Comprar na Shopee](https://s.shopee.com.br/50bCd5i0VJ) |
+| ![Body Splash Árabe Ayr 200ml- Fragrância Floral e](193.jpg) | Body Splash Árabe Ayr 200ml- Fragrância Floral e | Antes R$29,70 → Agora R$19,90 | [Comprar na Shopee](https://s.shopee.com.br/4qHmQmidqI) |
+| ![Sapateira 4/5 Andares Organizador de Sapatos Tênis](194.jpg) | Sapateira 4/5 Andares Organizador de Sapatos Tênis | Antes R$40,73 → Agora R$18,33 | [Comprar na Shopee](https://s.shopee.com.br/4fyMETjHBH) |
+| ![Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita](195.jpg) | Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita | Antes R$116,58 → Agora R$27,98 | [Comprar na Shopee](https://s.shopee.com.br/3B9YRiozE0) |
+| ![Fita LED 5m 120 LEDs/m 12V IP20 para Perfil Luz Quente](196.jpg) | Fita LED 5m 120 LEDs/m 12V IP20 para Perfil Luz Quente | Antes R$31,73 → Agora R$19,99 | [Comprar na Shopee](https://s.shopee.com.br/AUw9BCwGcY) |
+| ![Fone De Ouvido Bluetooth Orelha Gatinho Infantil Led](197.jpg) | Fone De Ouvido Bluetooth Orelha Gatinho Infantil Led | Antes R$98,21 → Agora R$27,50 | [Comprar na Shopee](https://s.shopee.com.br/AKciytwtxX) |
+| ![Kit Mini Umidificador Difusor Aromatizador Ambiente](198.jpg) | Kit Mini Umidificador Difusor Aromatizador Ambiente | Antes R$70,16 → Agora R$39,99 | [Comprar na Shopee](https://s.shopee.com.br/8AYEOv59M8) |
+| ![X55 Fones De Ouvido TWS Sleep Sem Fio Bluetooth](199.jpg) | X55 Fones De Ouvido TWS Sleep Sem Fio Bluetooth | Antes R$58,82 → Agora R$25,88 | [Comprar na Shopee](https://s.shopee.com.br/80EoCc5mh7) |
+| ![Mini Aspirador De Pó 3 em 1 a Vacuo Usb Portátil](200.jpg) | Mini Aspirador De Pó 3 em 1 a Vacuo Usb Portátil | Antes R$49,98 → Agora R$23,99 | [Comprar na Shopee](https://s.shopee.com.br/8VB4nX3sgE) |
+| ![Mini Portátil Carregador Power Bank 10000mAh Com 02](201.jpg) | Mini Portátil Carregador Power Bank 10000mAh Com 02 | Antes R$59,96 → Agora R$26,98 | [Comprar na Shopee](https://s.shopee.com.br/1153rl5DYk) |
+| ![Kit Saco A Vácuo Grande Organizador Edredom Coberto](202.jpg) | Kit Saco A Vácuo Grande Organizador Edredom Coberto | Antes R$53,06 → Agora R$16,45 | [Comprar na Shopee](https://s.shopee.com.br/1BOU444aDn) |
+| ![Tenis Masculino Escolar Academia Corrida Original](203.jpg) | Tenis Masculino Escolar Academia Corrida Original | Antes R$90,89 → Agora R$39,99 | [Comprar na Shopee](https://s.shopee.com.br/1LhuGN3wsq) |
+| ![Mini Caixinha De Som De Metal Bluetooth Amplificada de](204.jpg) | Mini Caixinha De Som De Metal Bluetooth Amplificada de | Antes R$29,20 → Agora R$18,98 | [Comprar na Shopee](https://s.shopee.com.br/1W1KSg3JXt) |
+| ![Ventilador de Teto com Luminária Controle Remoto LED 6](205.jpg) | Ventilador de Teto com Luminária Controle Remoto LED 6 | Antes R$127,67 → Agora R$54,90 | [Comprar na Shopee](https://s.shopee.com.br/1gKkez2gCw) |
+| ![4 lED À Prova D'água Para Jardim Muro e Varanda](206.jpg) | 4 lED À Prova D'água Para Jardim Muro e Varanda | Antes R$45,18 → Agora R$22,59 | [Comprar na Shopee](https://s.shopee.com.br/5LE31jJrYW) |
+| ![Estante Com Rodinhas Prateleira Organizadora Carrinho](207.jpg) | Estante Com Rodinhas Prateleira Organizadora Carrinho | Antes R$197,27 → Agora R$72,99 | [Comprar na Shopee](https://s.shopee.com.br/5VXTE2JEDZ) |
+| ![Kit Linha Coreana Hidrabene K-Sérum Harmonizador](208.jpg) | Kit Linha Coreana Hidrabene K-Sérum Harmonizador | Antes R$227,81 → Agora R$72,90 | [Comprar na Shopee](https://s.shopee.com.br/5fqtQLIasc) |
+| ![KIT ESSÊNCIAS 20ML + UMIDIFICADOR / AROMAS PARA CASA /](209.jpg) | KIT ESSÊNCIAS 20ML + UMIDIFICADOR / AROMAS PARA CASA / | Antes R$99,97 → Agora R$29,99 | [Comprar na Shopee](https://s.shopee.com.br/5qAJceHxXf) |
+| ![2026 Novo Q71 Fones de ouvido Bluetooth sem fio OWS](210.jpg) | 2026 Novo Q71 Fones de ouvido Bluetooth sem fio OWS | Antes R$147,59 → Agora R$42,80 | [Comprar na Shopee](https://s.shopee.com.br/60TjoxHKCi) |
+| ![Jogo Completo de Utensílios de Cozinha de Silicone](211.jpg) | Jogo Completo de Utensílios de Cozinha de Silicone | Antes R$68,59 → Agora R$34,98 | [Comprar na Shopee](https://s.shopee.com.br/5qAJcempJw) |
+| ![Alaxe5 Generation Original Speaker Immediate Shipping](212.jpg) | Alaxe5 Generation Original Speaker Immediate Shipping | Antes R$108,44 → Agora R$42,29 | [Comprar na Shopee](https://s.shopee.com.br/5fqtQLnSev) |
+| ![Kit Parafusadeira Elétrica/Furadeira 48 Peças À](213.jpg) | Kit Parafusadeira Elétrica/Furadeira 48 Peças À | Antes R$80,83 → Agora R$37,99 | [Comprar na Shopee](https://s.shopee.com.br/5VXTE2o5zu) |
+| ![Fone De Ouvido NOVO Ruído Cancelando Earbuds Bluetooth](214.jpg) | Fone De Ouvido NOVO Ruído Cancelando Earbuds Bluetooth | Antes R$60,58 → Agora R$19,99 | [Comprar na Shopee](https://s.shopee.com.br/5LE31jojKt) |
+| ![BABUCHE TOP PREMIUM - NUVEM MACIA 100 % DECORADA COM](215.jpg) | BABUCHE TOP PREMIUM - NUVEM MACIA 100 % DECORADA COM | Agora R$29,98 | [Comprar na Shopee](https://s.shopee.com.br/6VQ0PskHy8) |
+| ![Capa de Porta Natal Decoração de Natal Tecido](216.jpg) | Capa de Porta Natal Decoração de Natal Tecido | Antes R$49,74 → Agora R$18,90 | [Comprar na Shopee](https://s.shopee.com.br/6VQ0PtJYRu) |
+| ![Kit Body Splash Masculino 2x200ml NeoNoble Inspirado](217.jpg) | Kit Body Splash Masculino 2x200ml NeoNoble Inspirado | Antes R$52,44 → Agora R$21,50 | [Comprar na Shopee](https://s.shopee.com.br/6L6aDaKBmt) |
+| ![Tenis Infantil Menino Masculino Sapato Infantil Menino](218.jpg) | Tenis Infantil Menino Masculino Sapato Infantil Menino | Antes R$99,83 → Agora R$59,90 | [Comprar na Shopee](https://s.shopee.com.br/5VXTE3NMTk) |
+| ![Pote Hermético 2.5L Com Copo Medidor Bico Dosador](219.jpg) | Pote Hermético 2.5L Com Copo Medidor Bico Dosador | Antes R$28,84 → Agora R$17,88 | [Comprar na Shopee](https://s.shopee.com.br/5LE31kNzoj) |
+| ![Arara 4/5 Andares Multiuso c/ Sapateira, Cabideiro e](220.jpg) | Arara 4/5 Andares Multiuso c/ Sapateira, Cabideiro e | Antes R$174,96 → Agora R$41,99 | [Comprar na Shopee](https://s.shopee.com.br/5qAJcfM5nq) |
+| ![Jogo de Lençol 400 Fios Cama Solteiro Casal Queen King](221.jpg) | Jogo de Lençol 400 Fios Cama Solteiro Casal Queen King | Antes R$51,80 → Agora R$25,90 | [Comprar na Shopee](https://s.shopee.com.br/1153rn4PUn) |
+| ![Luminária de Mesa Abajur Cabeceira Escrivaninha LED 3](222.jpg) | Luminária de Mesa Abajur Cabeceira Escrivaninha LED 3 | Antes R$109,32 → Agora R$33,89 | [Comprar na Shopee](https://s.shopee.com.br/qldfU52pm) |
+| ![ANA1108 Caneta Depiladora Para Sobrancelhas,Nariz,](223.jpg) | ANA1108 Caneta Depiladora Para Sobrancelhas,Nariz, | Antes R$38,02 → Agora R$15,59 | [Comprar na Shopee](https://s.shopee.com.br/gSDTB5gAl) |
+| ![Kit Jogo de Alicates p/ Corte Eletrônico Artesanato &](224.jpg) | Kit Jogo de Alicates p/ Corte Eletrônico Artesanato & | Antes R$86,14 → Agora R$24,98 | [Comprar na Shopee](https://s.shopee.com.br/W8nGs6JVk) |
+| ![Principia kit com 2 Protetores solares com cor](225.jpg) | Principia kit com 2 Protetores solares com cor | Antes R$107,99 → Agora R$75,59 | [Comprar na Shopee](https://s.shopee.com.br/LpN4Z6wqj) |
+| ![Clareador De Axilas e Virilhas Melanina PhálleBeauty](226.jpg) | Clareador De Axilas e Virilhas Melanina PhálleBeauty | Antes R$39,80 → Agora R$18,31 | [Comprar na Shopee](https://s.shopee.com.br/qldfUeefa) |
+| ![Kit Jogo 46 Peças Chaves Soquetes Catraca Bits 1/4](227.jpg) | Kit Jogo 46 Peças Chaves Soquetes Catraca Bits 1/4 | Antes R$89,90 → Agora R$27,87 | [Comprar na Shopee](https://s.shopee.com.br/gSDTBfI0Z) |
+| ![Mini Ventilador Climatizador Ar](228.jpg) | Mini Ventilador Climatizador Ar | Antes R$85,49 → Agora R$41,89 | [Comprar na Shopee](https://s.shopee.com.br/W8nGsfvLY) |
+| ![Máquina de Cortar Cabelo Elétrica Profissional com](229.jpg) | Máquina de Cortar Cabelo Elétrica Profissional com | Antes R$99,66 → Agora R$34,88 | [Comprar na Shopee](https://s.shopee.com.br/LpN4ZgYgX) |
+| ![Carregador rápido de 120W com 6A USB C cabo 1M para Mi](230.jpg) | Carregador rápido de 120W com 6A USB C cabo 1M para Mi | Antes R$59,22 → Agora R$15,99 | [Comprar na Shopee](https://s.shopee.com.br/BVwsGhC1W) |
 
 ## 📱 Siga também
 - YouTube: https://www.youtube.com/@GabrielB2026
