@@ -8,7 +8,7 @@ Ofertas e cupons todos os dias, com preço baixo de verdade, sem enrolação.
 ## 🛍️ Site de ofertas
 👉 https://achados.me/lojashopee
 
-## 🛒 Catálogo — 30 ofertas
+## 🛒 Catálogo — 130 ofertas
 
 | Foto | Produto | Preço | Comprar |
 |---|---|---|---|
