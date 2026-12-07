@@ -8,7 +8,7 @@ Ofertas e cupons todos os dias, com preço baixo de verdade, sem enrolação.
 ## 🛍️ Site de ofertas
 👉 https://achados.me/lojashopee
 
-## 🛒 Catálogo — 730 ofertas
+## 🛒 Catálogo — 830 ofertas
 
 | Foto | Produto | Preço | Comprar |
 |---|---|---|---|
@@ -750,3 +750,103 @@ Ofertas e cupons todos os dias, com preço baixo de verdade, sem enrolação.
 - TikTok: https://www.tiktok.com/@achei.variedades.br
 - Threads: https://www.threads.com/@achei.variedades_
 - Facebook: https://www.facebook.com/61596644131416
+| ![Body Splash Afrodite Garden 200ml - AURA Beauty by. Jad](731.jpg) | Body Splash Afrodite Garden 200ml - AURA Beauty by. Jad | Antes R$118,83 → Agora R$85,56 | [Comprar na Shopee](https://s.shopee.com.br/8fUV7KrT4U) |
+| ![Kit 100 Bolas de Natal com Estrela ou Kit 50 Enfeite Ár](732.jpg) | Kit 100 Bolas de Natal com Estrela ou Kit 50 Enfeite Ár | Antes R$150,75 → Agora R$79,90 | [Comprar na Shopee](https://s.shopee.com.br/8pnvJdqpjX) |
+| ![Vestido Feminino Longo Com Decote Abertura Nos Seios Mo](733.jpg) | Vestido Feminino Longo Com Decote Abertura Nos Seios Mo | Antes R$116,00 → Agora R$32,48 | [Comprar na Shopee](https://s.shopee.com.br/8KreiisjkS) |
+| ![Conjunto Alfaiataria Calça Social com Bolso e Top sem A](734.jpg) | Conjunto Alfaiataria Calça Social com Bolso e Top sem A | Antes R$199,88 → Agora R$49,97 | [Comprar na Shopee](https://s.shopee.com.br/8VB4v1s6PV) |
+| ![Papel de Parede Líquido Super Luxo Decoração de Vários ](735.jpg) | Papel de Parede Líquido Super Luxo Decoração de Vários  | Antes R$139,98 → Agora R$69,99 | [Comprar na Shopee](https://s.shopee.com.br/80EoK6u0QQ) |
+| ![Kit Conjuntos Short Dool Pijama Baby MICRO ESTAMPADO Fe](736.jpg) | Kit Conjuntos Short Dool Pijama Baby MICRO ESTAMPADO Fe | Antes R$80,46 → Agora R$32,99 | [Comprar na Shopee](https://s.shopee.com.br/9fN2JBZZs8) |
+| ![Passadeira a Vapor Portátil 110V 800W para Roupas Tira ](737.jpg) | Passadeira a Vapor Portátil 110V 800W para Roupas Tira  | Antes R$130,41 → Agora R$59,99 | [Comprar na Shopee](https://s.shopee.com.br/9pgSVUYwXB) |
+| ![Kit Cozinha de Brinquedo Infantil Solta Água e Som Forn](738.jpg) | Kit Cozinha de Brinquedo Infantil Solta Água e Som Forn | Antes R$100,21 → Agora R$57,12 | [Comprar na Shopee](https://s.shopee.com.br/9KkBuZaqY6) |
+| ![Ring Light Iluminador Anel Luz 30cm 12 Polegadas Tripé ](739.jpg) | Ring Light Iluminador Anel Luz 30cm 12 Polegadas Tripé  | Antes R$90,37 → Agora R$46,99 | [Comprar na Shopee](https://s.shopee.com.br/9V3c6saDD9) |
+| ![Fruteira de Mesa ou Cesto Multiuso Cesta de metal portá](740.jpg) | Fruteira de Mesa ou Cesto Multiuso Cesta de metal portá | Antes R$89,17 → Agora R$42,80 | [Comprar na Shopee](https://s.shopee.com.br/AKcj6PX2WK) |
+| ![Luminaria Projetor De Estrelas Galaxy Abajur Quarto Cri](741.jpg) | Luminaria Projetor De Estrelas Galaxy Abajur Quarto Cri | Antes R$56,22 → Agora R$22,49 | [Comprar na Shopee](https://s.shopee.com.br/1W1KaBeCxQ) |
+| ![Organizador De Mesa Escritório Multiuso C/ Gaveta Nicho](742.jpg) | Organizador De Mesa Escritório Multiuso C/ Gaveta Nicho | Antes R$80,39 → Agora R$32,96 | [Comprar na Shopee](https://s.shopee.com.br/1LhuNseqIP) |
+| ![Celimax Hydrating Calming Cica Serum Mask, 2 Options](743.jpg) | Celimax Hydrating Calming Cica Serum Mask, 2 Options | Antes R$39,75 → Agora R$32,99 | [Comprar na Shopee](https://s.shopee.com.br/1qeAyncwHW) |
+| ![Kit 3 Necessaire Maquiagem Transparente WashBag A Prova](744.jpg) | Kit 3 Necessaire Maquiagem Transparente WashBag A Prova | Antes R$59,59 → Agora R$17,28 | [Comprar na Shopee](https://s.shopee.com.br/1gKkmUdZcV) |
+| ![Alicate Aplicador Com 100 Botões De Metal De Pressão Pa](745.jpg) | Alicate Aplicador Com 100 Botões De Metal De Pressão Pa | Antes R$29,84 → Agora R$19,99 | [Comprar na Shopee](https://s.shopee.com.br/qldmxgkJM) |
+| ![Conjunto Feminino de Academia Calça Legging + Top com A](746.jpg) | Conjunto Feminino de Academia Calça Legging + Top com A | Antes R$90,38 → Agora R$47,90 | [Comprar na Shopee](https://s.shopee.com.br/2qWiAe3aRA) |
+| ![Varal De Roupa Retratil sanfonado Parede varios tamanho](747.jpg) | Varal De Roupa Retratil sanfonado Parede varios tamanho | Agora R$34,90 | [Comprar na Shopee](https://s.shopee.com.br/2gDHyL4Dm9) |
+| ![Macaquinho Fitness Alcinha Costas Abertas Zero Transpar](748.jpg) | Macaquinho Fitness Alcinha Costas Abertas Zero Transpar | Antes R$224,95 → Agora R$44,99 | [Comprar na Shopee](https://s.shopee.com.br/3B9YZG2JlG) |
+| ![Sophia Bellar Body Splash Pink – Colônia Infantil 200ml](749.jpg) | Sophia Bellar Body Splash Pink – Colônia Infantil 200ml | Antes R$51,40 → Agora R$17,99 | [Comprar na Shopee](https://s.shopee.com.br/30q8Mx2x6F) |
+| ![Tenis Infantil Meninos Jogger Escolar Casual Camurça](750.jpg) | Tenis Infantil Meninos Jogger Escolar Casual Camurça | Antes R$79,48 → Agora R$44,51 | [Comprar na Shopee](https://s.shopee.com.br/2BH1NQ67n6) |
+| ![Colágeno Tipo 2 Original para Joelho Articulações Não D](751.jpg) | Colágeno Tipo 2 Original para Joelho Articulações Não D | Antes R$88,52 → Agora R$23,90 | [Comprar na Shopee](https://s.shopee.com.br/5qAJkANJ9p) |
+| ![Lanterna Potente 4 Núcleos LED - Prova d’Água e Recarre](752.jpg) | Lanterna Potente 4 Núcleos LED - Prova d’Água e Recarre | Antes R$31,68 → Agora R$19,01 | [Comprar na Shopee](https://s.shopee.com.br/5LE39FPDAk) |
+| ![Luminária Abajur de Mesa LED Luz Recarregável Touch Has](753.jpg) | Luminária Abajur de Mesa LED Luz Recarregável Touch Has | Antes R$82,83 → Agora R$28,99 | [Comprar na Shopee](https://s.shopee.com.br/5VXTLYOZpn) |
+| ![Luminária de Mesa LED Nossa Senhora Aparecida com Desig](754.jpg) | Luminária de Mesa LED Nossa Senhora Aparecida com Desig | Antes R$39,02 → Agora R$19,90 | [Comprar na Shopee](https://s.shopee.com.br/7fbxvXGKRE) |
+| ![Tapete Higiênico para Caixa de Areia de Gatos Anti Suje](755.jpg) | Tapete Higiênico para Caixa de Areia de Gatos Anti Suje | Antes R$47,25 → Agora R$18,90 | [Comprar na Shopee](https://s.shopee.com.br/7pvO7qFh6H) |
+| ![60/70/80/90/100/120 cm Varal de Parede Mágico Retrátil ](756.jpg) | 60/70/80/90/100/120 cm Varal de Parede Mágico Retrátil  | Antes R$119,39 → Agora R$79,99 | [Comprar na Shopee](https://s.shopee.com.br/8VB4v4hbsd) |
+| ![Cesto Porta Objetos Organizador de Mesa Decorativo e Po](757.jpg) | Cesto Porta Objetos Organizador de Mesa Decorativo e Po | Antes R$39,70 → Agora R$35,73 | [Comprar na Shopee](https://s.shopee.com.br/9zzshpbtpw) |
+| ![Arranjo de Orquídea Artificial Planta Decorativa Vaso e](758.jpg) | Arranjo de Orquídea Artificial Planta Decorativa Vaso e | Antes R$45,00 → Agora R$42,30 | [Comprar na Shopee](https://s.shopee.com.br/AAJIu8bGUz) |
+| ![Cortina Painel Blackout Com Velcro Autocolante Para Sal](759.jpg) | Cortina Painel Blackout Com Velcro Autocolante Para Sal | Antes R$59,75 → Agora R$23,90 | [Comprar na Shopee](https://s.shopee.com.br/AKcj6RadA2) |
+| ![Cortina Quarto Sala Antonella 2,00 x 1,80 com ilhós](760.jpg) | Cortina Quarto Sala Antonella 2,00 x 1,80 com ilhós | Antes R$36,13 → Agora R$29,99 | [Comprar na Shopee](https://s.shopee.com.br/AUw9IkZzp5) |
+| ![Prateleira multiuso 4 andares modular.](761.jpg) | Prateleira multiuso 4 andares modular. | Antes R$90,88 → Agora R$29,99 | [Comprar na Shopee](https://s.shopee.com.br/30q8MybkJg) |
+| ![Kit Prateleira Expositora Acrílica Transparente para Do](762.jpg) | Kit Prateleira Expositora Acrílica Transparente para Do | Antes R$52,86 → Agora R$44,93 | [Comprar na Shopee](https://s.shopee.com.br/3B9YZHb6yj) |
+| ![Shampoo Good Horse Vitamina A 700ml](763.jpg) | Shampoo Good Horse Vitamina A 700ml | Antes R$24,46 → Agora R$17,12 | [Comprar na Shopee](https://s.shopee.com.br/2gDHyMd0ze) |
+| ![guarda-chuva dobrável totalmente automático protetor so](764.jpg) | guarda-chuva dobrável totalmente automático protetor so | Antes R$50,11 → Agora R$27,06 | [Comprar na Shopee](https://s.shopee.com.br/2qWiAfcNeh) |
+| ![Kit Beleza Infantil Maleta Portátil Com Espelho, Maquia](765.jpg) | Kit Beleza Infantil Maleta Portátil Com Espelho, Maquia | Antes R$178,02 → Agora R$72,99 | [Comprar na Shopee](https://s.shopee.com.br/50bCkeU8G8) |
+| ![LED Luminária UV para Unhas com Clipe e Haste Flexível,](766.jpg) | LED Luminária UV para Unhas com Clipe e Haste Flexível, | Antes R$34,65 → Agora R$16,98 | [Comprar na Shopee](https://s.shopee.com.br/LpNC5dAyY) |
+| ![Perfume Attracione Feminino by Attracione Woman Mulher](767.jpg) | Perfume Attracione Feminino by Attracione Woman Mulher | Antes R$175,00 → Agora R$49,00 | [Comprar na Shopee](https://s.shopee.com.br/W8nOOcXdb) |
+| ![Combo 2 Chinelo Sandália Leve Confortável Masculino Res](768.jpg) | Combo 2 Chinelo Sandália Leve Confortável Masculino Res | Agora R$16,90 | [Comprar na Shopee](https://s.shopee.com.br/gSDahbuIe) |
+| ![Vestido Barrado Manga Infantil Menina Estampado Casual ](769.jpg) | Vestido Barrado Manga Infantil Menina Estampado Casual  | Antes R$70,19 → Agora R$37,90 | [Comprar na Shopee](https://s.shopee.com.br/qldn0bGxh) |
+| ![vestido feminino MIDI ELEGANTE TENDENCIA 2026 ENVIO RAP](770.jpg) | vestido feminino MIDI ELEGANTE TENDENCIA 2026 ENVIO RAP | Antes R$69,21 → Agora R$26,99 | [Comprar na Shopee](https://s.shopee.com.br/1153zJadck) |
+| ![Kit 06 Bermudas Masculinas Básicas - DryFit - Malha Lev](771.jpg) | Kit 06 Bermudas Masculinas Básicas - DryFit - Malha Lev | Antes R$199,71 → Agora R$69,90 | [Comprar na Shopee](https://s.shopee.com.br/5LE39I6XPK) |
+| ![Vestido Feminino Curto Festa de Alcinha Soltinho Confor](772.jpg) | Vestido Feminino Curto Festa de Alcinha Soltinho Confor | Antes R$110,90 → Agora R$34,38 | [Comprar na Shopee](https://s.shopee.com.br/5VXTLb5u4N) |
+| ![Árvore De Natal Pinheiro 210cm 600 Galhos Cheia Premium](773.jpg) | Árvore De Natal Pinheiro 210cm 600 Galhos Cheia Premium | Antes R$99,85 → Agora R$64,90 | [Comprar na Shopee](https://s.shopee.com.br/7fbxvZxefo) |
+| ![Tênis Feminino Streetwear Masculino Casual Academia Cam](774.jpg) | Tênis Feminino Streetwear Masculino Casual Academia Cam | Antes R$130,22 → Agora R$59,90 | [Comprar na Shopee](https://s.shopee.com.br/7pvO7sx1Kr) |
+| ![tênis feminino coração elegante casual moda sola baixa ](775.jpg) | tênis feminino coração elegante casual moda sola baixa  | Antes R$69,53 → Agora R$29,90 | [Comprar na Shopee](https://s.shopee.com.br/7Kz7WxyvLm) |
+| ![KIT 10/6 Porta Joias Portátil Mini Porta Joia com Divis](776.jpg) | KIT 10/6 Porta Joias Portátil Mini Porta Joia com Divis | Antes R$97,32 → Agora R$18,49 | [Comprar na Shopee](https://s.shopee.com.br/8AYEWVZHQW) |
+| ![Mochila Masculina Grande Reforçada Resistente à Água pa](777.jpg) | Mochila Masculina Grande Reforçada Resistente à Água pa | Antes R$199,67 → Agora R$59,90 | [Comprar na Shopee](https://s.shopee.com.br/80EoKCZulV) |
+| ![Mochila de Proteção Infantil para Bebês – Protetor de C](778.jpg) | Mochila de Proteção Infantil para Bebês – Protetor de C | Antes R$67,91 → Agora R$29,88 | [Comprar na Shopee](https://s.shopee.com.br/8VB4v7Y0kc) |
+| ![Organizador de Cintos Gravata Relógios Perfumes 34 x10 ](779.jpg) | Organizador de Cintos Gravata Relógios Perfumes 34 x10  | Antes R$80,24 → Agora R$32,90 | [Comprar na Shopee](https://s.shopee.com.br/8KreioYe5b) |
+| ![Panela de Pressão 4.5l Polida Panelux](780.jpg) | Panela de Pressão 4.5l Polida Panelux | Antes R$69,89 → Agora R$62,90 | [Comprar na Shopee](https://s.shopee.com.br/8pnvJjWk4i) |
+| ![Mochila Bolsa Feminina Impermeável Grande Resistente No](781.jpg) | Mochila Bolsa Feminina Impermeável Grande Resistente No | Antes R$99,98 → Agora R$40,99 | [Comprar na Shopee](https://s.shopee.com.br/BVwzoYSwm) |
+| ![Tapple Stop – Jogo de Tabuleiro Trava Letras com Tempor](782.jpg) | Tapple Stop – Jogo de Tabuleiro Trava Letras com Tempor | Antes R$111,14 → Agora R$38,90 | [Comprar na Shopee](https://s.shopee.com.br/1CWnVZ6Hl) |
+| ![Escorredor De Louça Pratos De Pia Cozinha 2 Andares Gra](783.jpg) | Escorredor De Louça Pratos De Pia Cozinha 2 Andares Gra | Antes R$81,43 → Agora R$39,90 | [Comprar na Shopee](https://s.shopee.com.br/W8nOQXCGs) |
+| ![Jogos De Lencol Berço Solteiro Casal Queen King 02 e 03](784.jpg) | Jogos De Lencol Berço Solteiro Casal Queen King 02 e 03 | Antes R$33,98 → Agora R$21,75 | [Comprar na Shopee](https://s.shopee.com.br/LpNC7Xpbr) |
+| ![Prateleira com cantos arredondados e suporte invisivel ](785.jpg) | Prateleira com cantos arredondados e suporte invisivel  | Antes R$75,89 → Agora R$62,23 | [Comprar na Shopee](https://s.shopee.com.br/AAJIuBwOem) |
+| ![Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete](786.jpg) | Sanitário Higiênico Canino Pet Educador Xixi Sim Tapete | Antes R$39,00 → Agora R$21,06 | [Comprar na Shopee](https://s.shopee.com.br/6fjQjlj3TU) |
+| ![Caneca Térmica Copo Magnética Misturador De Bebidas Mix](787.jpg) | Caneca Térmica Copo Magnética Misturador De Bebidas Mix | Antes R$69,54 → Agora R$31,99 | [Comprar na Shopee](https://s.shopee.com.br/6q2qw4iQ8X) |
+| ![Cortina Microfibra com Voil 5 metros Quarto Sala branca](788.jpg) | Cortina Microfibra com Voil 5 metros Quarto Sala branca | Antes R$59,89 → Agora R$49,71 | [Comprar na Shopee](https://s.shopee.com.br/70MH8Nhmna) |
+| ![Espelho Adnet Com Alça Couro Redondo Decorativo Várias ](789.jpg) | Espelho Adnet Com Alça Couro Redondo Decorativo Várias  | Antes R$58,72 → Agora R$22,90 | [Comprar na Shopee](https://s.shopee.com.br/7AfhKgh9Sd) |
+| ![Lustre Pendente Luminaria De Teto Led Moderna Quadrada ](790.jpg) | Lustre Pendente Luminaria De Teto Led Moderna Quadrada  | Antes R$181,79 → Agora R$59,99 | [Comprar na Shopee](https://s.shopee.com.br/7Kz7WzgW7g) |
+| ![Mão Francesa 20cm 25cm 30cm 40cm Suporte De Prateleira ](791.jpg) | Mão Francesa 20cm 25cm 30cm 40cm Suporte De Prateleira  | Agora R$16,90 | [Comprar na Shopee](https://s.shopee.com.br/8AYEWX84eH) |
+| ![Tapete 2,00 X 1,50 / 1,00 X 1,50 / 2,00 X 0,60 Peludo F](792.jpg) | Tapete 2,00 X 1,50 / 1,00 X 1,50 / 2,00 X 0,60 Peludo F | Antes R$89,80 → Agora R$44,90 | [Comprar na Shopee](https://s.shopee.com.br/8Kreiq7RJK) |
+| ![Aspirador De Po Vertical Portatil Sem Fio Recarregavel ](793.jpg) | Aspirador De Po Vertical Portatil Sem Fio Recarregavel  | Antes R$119,24 → Agora R$79,89 | [Comprar na Shopee](https://s.shopee.com.br/8VB4v96nyN) |
+| ![Kit Ate 14 Pinceis De Maquiagem Profissional Pincel De ](794.jpg) | Kit Ate 14 Pinceis De Maquiagem Profissional Pincel De  | Antes R$56,63 → Agora R$16,99 | [Comprar na Shopee](https://s.shopee.com.br/8fUV7S6AdQ) |
+| ![Porta Pincéis Maquiagem Organizador Mesa Porta Canetas ](795.jpg) | Porta Pincéis Maquiagem Organizador Mesa Porta Canetas  | Antes R$35,16 → Agora R$21,80 | [Comprar na Shopee](https://s.shopee.com.br/8pnvJl5XIT) |
+| ![VETRA Relógio Masculino Original Relogio Luxo a Prova d](796.jpg) | VETRA Relógio Masculino Original Relogio Luxo a Prova d | Agora R$79,90 | [Comprar na Shopee](https://s.shopee.com.br/70MH8Ogtwa) |
+| ![2 peças de relógios de moda feminina com pulseira de si](797.jpg) | 2 peças de relógios de moda feminina com pulseira de si | Agora R$15,45 | [Comprar na Shopee](https://s.shopee.com.br/7AfhKhgGbd) |
+| ![Caixa Organizadora para Roupas e Objetos Íntimos / Prát](798.jpg) | Caixa Organizadora para Roupas e Objetos Íntimos / Prát | Antes R$35,00 → Agora R$16,10 | [Comprar na Shopee](https://s.shopee.com.br/6fjQjmiAcY) |
+| ![Saia Midi Feminino Evase Gode Couro Fake Moda Evangelic](799.jpg) | Saia Midi Feminino Evase Gode Couro Fake Moda Evangelic | Antes R$100,00 → Agora R$40,00 | [Comprar na Shopee](https://s.shopee.com.br/6q2qw5hXHb) |
+| ![Vestido Infantil Menina Vermelho Natal Listrado Barrado](800.jpg) | Vestido Infantil Menina Vermelho Natal Listrado Barrado | Antes R$105,94 → Agora R$33,90 | [Comprar na Shopee](https://s.shopee.com.br/3VmOxxuE2y) |
+| ![Kit 4 Body Splash Árabe Importado Luxury Attaff Rose Ro](801.jpg) | Kit 4 Body Splash Árabe Importado Luxury Attaff Rose Ro | Antes R$98,02 → Agora R$49,99 | [Comprar na Shopee](https://s.shopee.com.br/3LSylfQ0B7) |
+| ![Potes De Inox Conjunto Multiuso 5 Andares Com Tampa](802.jpg) | Potes De Inox Conjunto Multiuso 5 Andares Com Tampa | Antes R$36,10 → Agora R$25,99 | [Comprar na Shopee](https://s.shopee.com.br/3qPFMaO6AE) |
+| ![Porta Sapatos Pendurável para Porta e Armário Organizad](803.jpg) | Porta Sapatos Pendurável para Porta e Armário Organizad | Antes R$63,71 → Agora R$28,67 | [Comprar na Shopee](https://s.shopee.com.br/3g5pAHOjVD) |
+| ![Tênis Casual Feminino Branco Masculino Conforto Premium](804.jpg) | Tênis Casual Feminino Branco Masculino Conforto Premium | Antes R$99,67 → Agora R$29,90 | [Comprar na Shopee](https://s.shopee.com.br/2qWiAkRuC4) |
+| ![KIT 4 Alicate Removedor Travas Fixadoras, Grampos, Forr](805.jpg) | KIT 4 Alicate Removedor Travas Fixadoras, Grampos, Forr | Antes R$140,37 → Agora R$72,99 | [Comprar na Shopee](https://s.shopee.com.br/2gDHyRSXX3) |
+| ![Boneca Bebê Reborn Unicórnio Menina Original Realista d](806.jpg) | Boneca Bebê Reborn Unicórnio Menina Original Realista d | Antes R$182,25 → Agora R$72,90 | [Comprar na Shopee](https://s.shopee.com.br/7VIXjKjPD5) |
+| ![Smartwatch MINI 38MM PRO Com monitor De Frequência Card](807.jpg) | Smartwatch MINI 38MM PRO Com monitor De Frequência Card | Antes R$199,96 → Agora R$53,99 | [Comprar na Shopee](https://s.shopee.com.br/5fqtXxqNvk) |
+| ![Novo Smartwatch Relógio Inteligente Assistente De Voz B](808.jpg) | Novo Smartwatch Relógio Inteligente Assistente De Voz B | Antes R$150,00 → Agora R$69,00 | [Comprar na Shopee](https://s.shopee.com.br/5qAJkGpkan) |
+| ![Cortina MADRI LUXO 3,00 x 2,50 c/ VOIL Branco - Decoraç](809.jpg) | Cortina MADRI LUXO 3,00 x 2,50 c/ VOIL Branco - Decoraç | Antes R$89,77 → Agora R$79,00 | [Comprar na Shopee](https://s.shopee.com.br/5LE39Lrebi) |
+| ![Brinquedo Caminhão Dinossauro Engolidor 2026 Porta-Carr](810.jpg) | Brinquedo Caminhão Dinossauro Engolidor 2026 Porta-Carr | Antes R$260,68 → Agora R$72,99 | [Comprar na Shopee](https://s.shopee.com.br/5VXTLer1Gl) |
+| ![Carrinho de Equilíbrio Infantil 4 Rodas Sem Pedal / Bri](811.jpg) | Carrinho de Equilíbrio Infantil 4 Rodas Sem Pedal / Bri | Antes R$199,97 → Agora R$77,99 | [Comprar na Shopee](https://s.shopee.com.br/7fbxveDV5w) |
+| ![Jogos ​​Labirinto Magnético Montessori de Madeira - Cla](812.jpg) | Jogos ​​Labirinto Magnético Montessori de Madeira - Cla | Antes R$80,81 → Agora R$29,90 | [Comprar na Shopee](https://s.shopee.com.br/7pvO7xCrkz) |
+| ![78 x 62cm Tapete Higiênico EVA Coletor de Areia Para Ga](813.jpg) | 78 x 62cm Tapete Higiênico EVA Coletor de Areia Para Ga | Antes R$97,19 → Agora R$34,99 | [Comprar na Shopee](https://s.shopee.com.br/7Kz7X2Ellu) |
+| ![Espelho Pinterest Orgânico Decorativo Grande 64x44cm Bo](814.jpg) | Espelho Pinterest Orgânico Decorativo Grande 64x44cm Bo | Antes R$98,32 → Agora R$58,01 | [Comprar na Shopee](https://s.shopee.com.br/7VIXjLE8Qx) |
+| ![Kit com 2 prateleiras de madeira industrial com suporte](815.jpg) | Kit com 2 prateleiras de madeira industrial com suporte | Antes R$36,59 → Agora R$22,32 | [Comprar na Shopee](https://s.shopee.com.br/5fqtXyL79c) |
+| ![Maquina Eletrica Cozedor Ovos Vapor Egg Cooker110v Envi](816.jpg) | Maquina Eletrica Cozedor Ovos Vapor Egg Cooker110v Envi | Antes R$99,31 → Agora R$28,80 | [Comprar na Shopee](https://s.shopee.com.br/1qeAywMAnm) |
+| ![Conjunto 10 ou 20 Organizador de Sapatos Ajustável Anti](817.jpg) | Conjunto 10 ou 20 Organizador de Sapatos Ajustável Anti | Antes R$39,85 → Agora R$25,90 | [Comprar na Shopee](https://s.shopee.com.br/1gKkmdMo8l) |
+| ![Barbie™ X Lovito Relógio De Quartzo Com Corrente Elegan](818.jpg) | Barbie™ X Lovito Relógio De Quartzo Com Corrente Elegan | Agora R$59,90 | [Comprar na Shopee](https://s.shopee.com.br/qldn6Pypc) |
+| ![12 Kits de 8 mini Conjunto De Pincéis De Maquiagem](819.jpg) | 12 Kits de 8 mini Conjunto De Pincéis De Maquiagem | Antes R$101,38 → Agora R$34,47 | [Comprar na Shopee](https://s.shopee.com.br/gSDanQcAb) |
+| ![Macacão Fitness Feminino Flare Costa Nua Trançado Decot](820.jpg) | Macacão Fitness Feminino Flare Costa Nua Trançado Decot | Antes R$160,59 → Agora R$73,87 | [Comprar na Shopee](https://s.shopee.com.br/1BOUBiOi9i) |
+| ![Macacão Feminino Longo Alfaiataria Mula Manca Regata Al](821.jpg) | Macacão Feminino Longo Alfaiataria Mula Manca Regata Al | Antes R$158,86 → Agora R$69,90 | [Comprar na Shopee](https://s.shopee.com.br/5fqtXzlB5G) |
+| ![Calça Wide Leg Jeans Feminina Sem Elastano Tamanho 34 a](822.jpg) | Calça Wide Leg Jeans Feminina Sem Elastano Tamanho 34 a | Antes R$188,89 → Agora R$51,00 | [Comprar na Shopee](https://s.shopee.com.br/5qAJkIkXkJ) |
+| ![Kit 6 Saquinhos Maternidade com Zíper e Tag Bordada – O](823.jpg) | Kit 6 Saquinhos Maternidade com Zíper e Tag Bordada – O | Agora R$29,80 | [Comprar na Shopee](https://s.shopee.com.br/60TjwbjuPM) |
+| ![40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferr](824.jpg) | 40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferr | Antes R$68,27 → Agora R$27,99 | [Comprar na Shopee](https://s.shopee.com.br/6AnA8ujH4P) |
+| ![Tenis Masculino Casual Unissex Branco 34 Ao 43 Macio Co](825.jpg) | Tenis Masculino Casual Unissex Branco 34 Ao 43 Macio Co | Antes R$199,95 → Agora R$39,99 | [Comprar na Shopee](https://s.shopee.com.br/6L6aLDidjS) |
+| ![Tênis Feminino casual leve e confortável para lazer e t](826.jpg) | Tênis Feminino casual leve e confortável para lazer e t | Antes R$46,12 → Agora R$36,90 | [Comprar na Shopee](https://s.shopee.com.br/AKcj6abo7a) |
+| ![Mochila Térmica Grande Capacidade Cooler Portátil Pique](827.jpg) | Mochila Térmica Grande Capacidade Cooler Portátil Pique | Antes R$99,86 → Agora R$36,95 | [Comprar na Shopee](https://s.shopee.com.br/AUw9ItbAmd) |
+| ![TOMI MITO Bolsa Feminina Grande para Escritório e Rotin](828.jpg) | TOMI MITO Bolsa Feminina Grande para Escritório e Rotin | Antes R$189,16 → Agora R$69,99 | [Comprar na Shopee](https://s.shopee.com.br/80EoKIkgrA) |
+| ![Lançamento De Smartwatch Relógio Inteligente Com Tela I](829.jpg) | Lançamento De Smartwatch Relógio Inteligente Com Tela I | Antes R$116,19 → Agora R$42,99 | [Comprar na Shopee](https://s.shopee.com.br/8AYEWbk3WD) |
+| ![Mochila Executiva Impermeável Unissex Reforçada com Cab](830.jpg) | Mochila Executiva Impermeável Unissex Reforçada com Cab | Antes R$90,88 → Agora R$29,99 | [Comprar na Shopee](https://s.shopee.com.br/8KreiujQBG) |
