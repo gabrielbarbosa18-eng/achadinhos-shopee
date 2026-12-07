@@ -8,7 +8,7 @@ Ofertas e cupons todos os dias, com preço baixo de verdade, sem enrolação.
 ## 🛍️ Site de ofertas
 👉 https://achados.me/lojashopee
 
-## 🛒 Catálogo — 930 ofertas
+## 🛒 Catálogo — 1000 ofertas
 
 | Foto | Produto | Preço | Comprar |
 |---|---|---|---|
@@ -950,3 +950,73 @@ Ofertas e cupons todos os dias, com preço baixo de verdade, sem enrolação.
 | ![Kit 6 Potes Porta Temperos 200ml Organizador de Cozinha](928.jpg) | Kit 6 Potes Porta Temperos 200ml Organizador de Cozinha | Antes R$24,90 → Agora R$17,93 | [Comprar na Shopee](https://s.shopee.com.br/1LhuOxmyYf) |
 | ![Kit 2 Suportes Organizador Cozinha Banheiro Plástico Co](929.jpg) | Kit 2 Suportes Organizador Cozinha Banheiro Plástico Co | Antes R$49,72 → Agora R$17,90 | [Comprar na Shopee](https://s.shopee.com.br/1qeAzsl4Xm) |
 | ![Varal De Chão Reforçado Inox Retrátil Grande](930.jpg) | Varal De Chão Reforçado Inox Retrátil Grande | Antes R$89,40 → Agora R$59,90 | [Comprar na Shopee](https://s.shopee.com.br/1gKknZlhsl) |
+| ![Shampoo Escurecedor Cabelos Brancos Tonalizante Colored](931.jpg) | Shampoo Escurecedor Cabelos Brancos Tonalizante Colored | Antes R$68,59 → Agora R$15,09 | [Comprar na Shopee](https://s.shopee.com.br/qldomNdU8) |
+| ![Alicate Aplicador Para Botao De Metal De Pressao Roupa ](932.jpg) | Alicate Aplicador Para Botao De Metal De Pressao Roupa  | Agora R$21,49 | [Comprar na Shopee](https://s.shopee.com.br/gSDcTOGp7) |
+| ![Tênis Masculino Academia Casual Esportivo Leve Macio Pa](933.jpg) | Tênis Masculino Academia Casual Esportivo Leve Macio Pa | Antes R$89,11 → Agora R$49,90 | [Comprar na Shopee](https://s.shopee.com.br/1BOUDOMMoE) |
+| ![Capa Para Cartão De Passaporte De Viagem À Prova D'água](934.jpg) | Capa Para Cartão De Passaporte De Viagem À Prova D'água | Antes R$49,83 → Agora R$29,90 | [Comprar na Shopee](https://s.shopee.com.br/115415N09D) |
+| ![Macacão Longo Feminino Pantalona Sensorial Marrant Com ](935.jpg) | Macacão Longo Feminino Pantalona Sensorial Marrant Com  | Antes R$145,44 → Agora R$79,99 | [Comprar na Shopee](https://s.shopee.com.br/BVx1YQAq4) |
+| ![Varão Extensível de Pressão Sem Furar paraCortina de Ba](936.jpg) | Varão Extensível de Pressão Sem Furar paraCortina de Ba | Antes R$80,83 → Agora R$37,99 | [Comprar na Shopee](https://s.shopee.com.br/70MHA7ZMEa) |
+| ![Boneca Reborn Bebê Girafinha Luxo Original Realista de ](937.jpg) | Boneca Reborn Bebê Girafinha Luxo Original Realista de  | Antes R$216,86 → Agora R$75,90 | [Comprar na Shopee](https://s.shopee.com.br/7AfhMQYitd) |
+| ![Óculos de Sol Polarizado para Corrida: Conforto, Estilo](938.jpg) | Óculos de Sol Polarizado para Corrida: Conforto, Estilo | Antes R$79,12 → Agora R$26,90 | [Comprar na Shopee](https://s.shopee.com.br/6fjQlVacuY) |
+| ![Boneca Com Chupeta Mamadeira Lola BabyRosa Menina Brinq](939.jpg) | Boneca Com Chupeta Mamadeira Lola BabyRosa Menina Brinq | Antes R$70,71 → Agora R$28,99 | [Comprar na Shopee](https://s.shopee.com.br/6q2qxoZzZb) |
+| ![T900 Ultra Smartwatch Relógio Inteligente Prova Bluetoo](940.jpg) | T900 Ultra Smartwatch Relógio Inteligente Prova Bluetoo | Antes R$149,38 → Agora R$47,80 | [Comprar na Shopee](https://s.shopee.com.br/7fbxxLWosm) |
+| ![Cortina 3,00 x 2,50 Sala Quarto para Varão de 2,5 Tecid](941.jpg) | Cortina 3,00 x 2,50 Sala Quarto para Varão de 2,5 Tecid | Antes R$120,17 → Agora R$69,70 | [Comprar na Shopee](https://s.shopee.com.br/2LaRbYdNlx) |
+| ![Kit 100 unid - Tapete Higiênico PetCharm Slim -Tamanho ](942.jpg) | Kit 100 unid - Tapete Higiênico PetCharm Slim -Tamanho  | Antes R$119,39 → Agora R$79,99 | [Comprar na Shopee](https://s.shopee.com.br/2BH1PFe16w) |
+| ![Porta Jóias Multi-Função Portátil De Couro Organizador ](943.jpg) | Porta Jóias Multi-Função Portátil De Couro Organizador  | Antes R$30,17 → Agora R$15,99 | [Comprar na Shopee](https://s.shopee.com.br/20xbCweeRv) |
+| ![Toalha de Mesa Vazada 100% Algodão Mesa Posta 4 6 8 10 ](944.jpg) | Toalha de Mesa Vazada 100% Algodão Mesa Posta 4 6 8 10  | Antes R$50,62 → Agora R$39,99 | [Comprar na Shopee](https://s.shopee.com.br/1qeB0dfHmu) |
+| ![24un Pote Marmita para Freezer Microondas Fitness Comid](945.jpg) | 24un Pote Marmita para Freezer Microondas Fitness Comid | Antes R$99,96 → Agora R$23,99 | [Comprar na Shopee](https://s.shopee.com.br/1gKkoKfv7t) |
+| ![Cortina Blackout 100% para Sala, Quarto Veda Luz tecido](946.jpg) | Cortina Blackout 100% para Sala, Quarto Veda Luz tecido | Agora R$69,90 | [Comprar na Shopee](https://s.shopee.com.br/4VewBXvX5h) |
+| ![Kit 2 Travesseiros ortopédicos cervical magnéticos ANTI](947.jpg) | Kit 2 Travesseiros ortopédicos cervical magnéticos ANTI | Antes R$150,74 → Agora R$79,89 | [Comprar na Shopee](https://s.shopee.com.br/40ifacxR6c) |
+| ![Sapateira Multiuso Para Calçados 4/5/6/7 Andares Organi](948.jpg) | Sapateira Multiuso Para Calçados 4/5/6/7 Andares Organi | Antes R$69,04 → Agora R$52,47 | [Comprar na Shopee](https://s.shopee.com.br/4B25mvwnlf) |
+| ![Mesas Laterais Monopé De Madeira Design Orgânico Canto ](949.jpg) | Mesas Laterais Monopé De Madeira Design Orgânico Canto  | Antes R$157,84 → Agora R$59,98 | [Comprar na Shopee](https://s.shopee.com.br/1154178rC4) |
+| ![Relógio Feminino Prova D´agua de Quartzo Pulseira Elást](950.jpg) | Relógio Feminino Prova D´agua de Quartzo Pulseira Elást | Agora R$19,99 | [Comprar na Shopee](https://s.shopee.com.br/1BOUDQ8Dr7) |
+| ![ROOGEN Relógio De Pulso Para masculino À Prova D'água D](951.jpg) | ROOGEN Relógio De Pulso Para masculino À Prova D'água D | Agora R$49,99 | [Comprar na Shopee](https://s.shopee.com.br/20xbCy0NrJ) |
+| ![Relógio feminino Dourado Original a Prova d'água CONJUN](952.jpg) | Relógio feminino Dourado Original a Prova d'água CONJUN | Agora R$22,99 | [Comprar na Shopee](https://s.shopee.com.br/2VtrnsyTqQ) |
+| ![Bolsa feminina nylon impermeável vira mochila transvers](953.jpg) | Bolsa feminina nylon impermeável vira mochila transvers | Antes R$98,79 → Agora R$37,54 | [Comprar na Shopee](https://s.shopee.com.br/2LaRbZz7BP) |
+| ![Relógio Smartwatch Original X9 Pro Série 45mm, GPS, NFC](954.jpg) | Relógio Smartwatch Original X9 Pro Série 45mm, GPS, NFC | Antes R$201,77 → Agora R$62,55 | [Comprar na Shopee](https://s.shopee.com.br/BVx1b7Ma0) |
+| ![2024 Novo T800 Ultra 2 Series 9 Resposta Ao Gesto Smart](955.jpg) | 2024 Novo T800 Ultra 2 Series 9 Resposta Ao Gesto Smart | Antes R$199,48 → Agora R$45,88 | [Comprar na Shopee](https://s.shopee.com.br/1CWpI7zuz) |
+| ![Kit Cozinha Infantil Brinquedo peça Air Fryer Panela Fo](956.jpg) | Kit Cozinha Infantil Brinquedo peça Air Fryer Panela Fo | Antes R$88,76 → Agora R$39,94 | [Comprar na Shopee](https://s.shopee.com.br/7Kz7YmEnSS) |
+| ![Smartwatch D20 Pró/ Coloca Foto na Tela Esportivo Bluet](957.jpg) | Smartwatch D20 Pró/ Coloca Foto na Tela Esportivo Bluet | Antes R$55,88 → Agora R$17,88 | [Comprar na Shopee](https://s.shopee.com.br/7VIXl5EA7V) |
+| ![Óculos Vr Box 2.0 Realidade Virtual + Controle Cardboar](958.jpg) | Óculos Vr Box 2.0 Realidade Virtual + Controle Cardboar | Antes R$72,13 → Agora R$56,98 | [Comprar na Shopee](https://s.shopee.com.br/7fbxxODWmY) |
+| ![Brinquedo Bancadinha com Martelo e Pinos Geométricos Ed](959.jpg) | Brinquedo Bancadinha com Martelo e Pinos Geométricos Ed | Antes R$88,92 → Agora R$32,90 | [Comprar na Shopee](https://s.shopee.com.br/7pvO9hCtRb) |
+| ![Pescaria Magnética Brinquedo Infantil Montessori de Mad](960.jpg) | Pescaria Magnética Brinquedo Infantil Montessori de Mad | Antes R$74,00 → Agora R$25,90 | [Comprar na Shopee](https://s.shopee.com.br/6fjQlYHKoO) |
+| ![KIT NIVEA Hidratante Firmador Nivea Q10 400ml - 2 unida](961.jpg) | KIT NIVEA Hidratante Firmador Nivea Q10 400ml - 2 unida | Antes R$87,56 → Agora R$35,90 | [Comprar na Shopee](https://s.shopee.com.br/20xbCz8mMX) |
+| ![Relógio Original Masculino Premium Luxo](962.jpg) | Relógio Original Masculino Premium Luxo | Agora R$20,99 | [Comprar na Shopee](https://s.shopee.com.br/2Vtrnu6sLe) |
+| ![Kit 3 Cabides De Madeira Organizador Para Cintos Gravat](963.jpg) | Kit 3 Cabides De Madeira Organizador Para Cintos Gravat | Antes R$60,65 → Agora R$27,90 | [Comprar na Shopee](https://s.shopee.com.br/2LaRbb7Vgd) |
+| ![Smartwatch S10 Pro Relogio Inteligente Serie 10 Bluetoo](964.jpg) | Smartwatch S10 Pro Relogio Inteligente Serie 10 Bluetoo | Antes R$199,64 → Agora R$55,90 | [Comprar na Shopee](https://s.shopee.com.br/BVx1cFl5E) |
+| ![Almofada H Protetora Pescoço Cinto Segurança CARRO VIAG](965.jpg) | Almofada H Protetora Pescoço Cinto Segurança CARRO VIAG | Antes R$59,58 → Agora R$39,92 | [Comprar na Shopee](https://s.shopee.com.br/1CWpJGOQD) |
+| ![Smartwatch D20 relógio Colocar foto com tela hd y68 blu](966.jpg) | Smartwatch D20 relógio Colocar foto com tela hd y68 blu | Antes R$70,90 → Agora R$21,98 | [Comprar na Shopee](https://s.shopee.com.br/3VmOzkXrqM) |
+| ![Organizador de Banho Escorredor de Água - Sacola para B](967.jpg) | Organizador de Banho Escorredor de Água - Sacola para B | Antes R$28,18 → Agora R$16,91 | [Comprar na Shopee](https://s.shopee.com.br/3LSynRYVBL) |
+| ![Organizador Duplo para Cosméticos Perfumes Maquiagem e ](968.jpg) | Organizador Duplo para Cosméticos Perfumes Maquiagem e  | Antes R$40,13 → Agora R$26,89 | [Comprar na Shopee](https://s.shopee.com.br/3B9Yb8Z8WK) |
+| ![Prateleira Banheiro Retangular Plástica Adesiva Sem Fur](969.jpg) | Prateleira Banheiro Retangular Plástica Adesiva Sem Fur | Antes R$28,19 → Agora R$17,76 | [Comprar na Shopee](https://s.shopee.com.br/30q8OpZlrJ) |
+| ![Tênis De Corrida Profissional Para Maratona Flying Burn](970.jpg) | Tênis De Corrida Profissional Para Maratona Flying Burn | Antes R$191,48 → Agora R$76,59 | [Comprar na Shopee](https://s.shopee.com.br/2qWiCWaPCI) |
+| ![Caçarola Antiaderente Avulsa Panela com Tampa de Vidro](971.jpg) | Caçarola Antiaderente Avulsa Panela com Tampa de Vidro | Antes R$49,71 → Agora R$33,80 | [Comprar na Shopee](https://s.shopee.com.br/4VewBb3Bld) |
+| ![Garrafa Térmica Nórdica Berlim Café 1L Cabo De Madeira ](972.jpg) | Garrafa Térmica Nórdica Berlim Café 1L Cabo De Madeira  | Antes R$110,93 → Agora R$59,90 | [Comprar na Shopee](https://s.shopee.com.br/40ifag55mY) |
+| ![Relogio Smartwatch Feminino Masculino Series 10 Para An](973.jpg) | Relogio Smartwatch Feminino Masculino Series 10 Para An | Antes R$204,13 → Agora R$48,99 | [Comprar na Shopee](https://s.shopee.com.br/4B25mz4SRb) |
+| ![Mochila Notebook Masculina Feminina Resistente à Água T](974.jpg) | Mochila Notebook Masculina Feminina Resistente à Água T | Antes R$80,37 → Agora R$32,95 | [Comprar na Shopee](https://s.shopee.com.br/11541AGVs0) |
+| ![Smartwatch Original X10 T900 T900 Ultra Série 9 Bússola](975.jpg) | Smartwatch Original X10 T900 T900 Ultra Série 9 Bússola | Antes R$99,80 → Agora R$49,90 | [Comprar na Shopee](https://s.shopee.com.br/1BOUDTFsX3) |
+| ![Bebê Boneca Reborn Realista Fofinha Corpinho Siliconado](976.jpg) | Bebê Boneca Reborn Realista Fofinha Corpinho Siliconado | Antes R$221,35 → Agora R$81,90 | [Comprar na Shopee](https://s.shopee.com.br/70MHACOTAm) |
+| ![Brinquedo de Mastigar para Cachorro - Limpeza Dental, M](977.jpg) | Brinquedo de Mastigar para Cachorro - Limpeza Dental, M | Antes R$68,51 → Agora R$23,98 | [Comprar na Shopee](https://s.shopee.com.br/7AfhMVNppp) |
+| ![Brinquedo de Mastigar para Grandes Cachorro Limpeza Den](978.jpg) | Brinquedo de Mastigar para Grandes Cachorro Limpeza Den | Antes R$43,09 → Agora R$18,96 | [Comprar na Shopee](https://s.shopee.com.br/6fjQlaPjqk) |
+| ![Kit Shampoo para Cachorro Neutro + Condicionador 500ml ](979.jpg) | Kit Shampoo para Cachorro Neutro + Condicionador 500ml  | Antes R$39,80 → Agora R$19,90 | [Comprar na Shopee](https://s.shopee.com.br/6q2qxtP6Vn) |
+| ![Luminaria De Mesa Com Garra Presilha Bivolt Leitura Est](980.jpg) | Luminaria De Mesa Com Garra Presilha Bivolt Leitura Est | Antes R$78,97 → Agora R$22,90 | [Comprar na Shopee](https://s.shopee.com.br/7fbxxQLvoy) |
+| ![Escova de Banho para Pets com Reservatório de Shampoo S](981.jpg) | Escova de Banho para Pets com Reservatório de Shampoo S | Antes R$27,99 → Agora R$22,95 | [Comprar na Shopee](https://s.shopee.com.br/AUw9KdkLKu) |
+| ![Kit 14 Peças Enxoval Bebe 3 Cueiros 6 Paninhos De Boca ](982.jpg) | Kit 14 Peças Enxoval Bebe 3 Cueiros 6 Paninhos De Boca  | Antes R$120,97 → Agora R$41,13 | [Comprar na Shopee](https://s.shopee.com.br/AKcj8Kkyft) |
+| ![Bota Feminina Caterpillar Adventure Reforçada.](983.jpg) | Bota Feminina Caterpillar Adventure Reforçada. | Antes R$178,89 → Agora R$67,98 | [Comprar na Shopee](https://s.shopee.com.br/AAJIw1lc0s) |
+| ![Tapete de Água Inflável para Bebê Sensorial Coordenação](984.jpg) | Tapete de Água Inflável para Bebê Sensorial Coordenação | Antes R$49,97 → Agora R$18,99 | [Comprar na Shopee](https://s.shopee.com.br/9zzsjimFLr) |
+| ![Tênis Futsal (Salão) / O "Calce Perfeito" do Jogador Cl](985.jpg) | Tênis Futsal (Salão) / O "Calce Perfeito" do Jogador Cl | Antes R$99,98 → Agora R$44,99 | [Comprar na Shopee](https://s.shopee.com.br/8VB4wxrxOa) |
+| ![Caixa de Ferramentas Profissional 14/16/18/20/23 Polega](986.jpg) | Caixa de Ferramentas Profissional 14/16/18/20/23 Polega | Antes R$99,97 → Agora R$34,99 | [Comprar na Shopee](https://s.shopee.com.br/1BOUDUsexA) |
+| ![Kit Blocos Magnéticos de Montar e Bonecos Infantil Brin](987.jpg) | Kit Blocos Magnéticos de Montar e Bonecos Infantil Brin | Antes R$120,11 → Agora R$68,46 | [Comprar na Shopee](https://s.shopee.com.br/11541BtII9) |
+| ![Bolsa/mala De Ferramentas Grande Resistente Lona Profis](988.jpg) | Bolsa/mala De Ferramentas Grande Resistente Lona Profis | Antes R$101,45 → Agora R$31,45 | [Comprar na Shopee](https://s.shopee.com.br/qldostvd8) |
+| ![Sapatilha Tênis Unissex Náutica Aquática Esporte Ar Liv](989.jpg) | Sapatilha Tênis Unissex Náutica Aquática Esporte Ar Liv | Antes R$69,53 → Agora R$29,90 | [Comprar na Shopee](https://s.shopee.com.br/gSDcZuYy7) |
+| ![Sapatilha Aquática Antiderrapante Neoprene Secagem Rápi](990.jpg) | Sapatilha Aquática Antiderrapante Neoprene Secagem Rápi | Agora R$39,90 | [Comprar na Shopee](https://s.shopee.com.br/1qeB0iq7bM) |
+| ![tênis infantil masculino tenis infantil menino casual j](991.jpg) | tênis infantil masculino tenis infantil menino casual j | Antes R$69,86 → Agora R$48,90 | [Comprar na Shopee](https://s.shopee.com.br/9AQlkCowkT) |
+| ![Bota Masculina Adventure Attack Lançamento Tênis Mascul](992.jpg) | Bota Masculina Adventure Attack Lançamento Tênis Mascul | Agora R$99,90 | [Comprar na Shopee](https://s.shopee.com.br/8fUV9HqqlO) |
+| ![Mochila Maternidade Térmica Impermeável Grande Capacida](993.jpg) | Mochila Maternidade Térmica Impermeável Grande Capacida | Antes R$173,63 → Agora R$32,99 | [Comprar na Shopee](https://s.shopee.com.br/8pnvLaqDQR) |
+| ![Cuscuzeira De Alumínio Polido N°18/16 Cuscuzeiro Grande](994.jpg) | Cuscuzeira De Alumínio Polido N°18/16 Cuscuzeiro Grande | Antes R$35,13 → Agora R$31,97 | [Comprar na Shopee](https://s.shopee.com.br/8Krekfs7RM) |
+| ![Apresentador Sem Fio PPT USB Controle Slide PowerPoint ](995.jpg) | Apresentador Sem Fio PPT USB Controle Slide PowerPoint  | Antes R$81,44 → Agora R$21,99 | [Comprar na Shopee](https://s.shopee.com.br/8VB4wyrU6P) |
+| ![Pipoqueira Panela de Pipoca Antiaderente Teflon](996.jpg) | Pipoqueira Panela de Pipoca Antiaderente Teflon | Antes R$129,80 → Agora R$64,90 | [Comprar na Shopee](https://s.shopee.com.br/7fbxxSTvKu) |
+| ![Porta Shampoo Cantoneira Dupla,Tripla Prateleira Suport](997.jpg) | Porta Shampoo Cantoneira Dupla,Tripla Prateleira Suport | Antes R$49,81 → Agora R$29,39 | [Comprar na Shopee](https://s.shopee.com.br/7pvO9lTHzx) |
+| ![Lâmpada Pôr do Sol com Controle Remoto Luz Noturna USB ](998.jpg) | Lâmpada Pôr do Sol com Controle Remoto Luz Noturna USB  | Antes R$42,20 → Agora R$27,85 | [Comprar na Shopee](https://s.shopee.com.br/7Kz7YqVC0s) |
+| ![Suporte Tablet e Celular Metálico Rotativo de Liga de A](999.jpg) | Suporte Tablet e Celular Metálico Rotativo de Liga de A | Antes R$49,77 → Agora R$21,90 | [Comprar na Shopee](https://s.shopee.com.br/7VIXl9UYfv) |
+| ![Conjunto 7 Organizadores Multiuso para Gavetas, Armário](1000.jpg) | Conjunto 7 Organizadores Multiuso para Gavetas, Armário | Antes R$50,69 → Agora R$35,99 | [Comprar na Shopee](https://s.shopee.com.br/8KrekgRNz6) |
